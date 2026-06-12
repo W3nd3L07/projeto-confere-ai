@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confere Aí - Combate à Desinformação</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h1>Confere Aí</h1>
+        <p>Prevenção e checagem de fatos online</p>
+    </header>
+
+    <main>
+        <article class="cartao">
+            <div class="cartao-interno">
+                
+                <div class="cartao-frente">
+                    <img src="https://via.placeholder.com/260x120" alt="Imagem ilustrativa" class="cartao-imagem">
+                    <h2>"Água com açúcar cura gripe?"</h2>
+                </div>
+                
+                <div class="cartao-verso">
+                    <p><strong>Falso!</strong> A desinformação na saúde pode levar a decisões prejudiciais. Sempre verifique as fontes!</p>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
+/* 1. RESET BÁSICO (Zera as margens e define o comportamento das caixas) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. ESTILO DO CORPO DA PÁGINA (Apenas para organizar visualmente) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 3. ESTILO DO CABEÇALHO */
+.cabecalho {
+    width: 100%;
+    background-color: #0076d6;
+    color: white;
+    text-align: center;
+    padding: 15px 25px; /* Espaçamento interno */
+    margin-bottom: 30px; /* Afasta o cabeçalho do cartão */
+}
+
+/* 4. ESTILO DO CARTÃO */
+.cartao {
+    width: 260px;
+    height: 200px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Garante que a imagem não saia das bordas arredondadas */
+}
+
+/* 5. CONTEÚDO INTERNO DO CARTÃO */
+.cartao-interno {
+    padding: 15px;
+}
+
+.cartao-interno h2 {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: #c62828; /* Cor vermelha para destacar a fake news */
+}
+
+.cartao-verso {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* 6. ESTILO DA IMAGEM DO CARTÃO */
+.cartao-imagem {
+    width: 100%;
+    height: auto;
+    display: block;
+}
